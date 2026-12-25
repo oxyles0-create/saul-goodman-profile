@@ -3,7 +3,6 @@
   .hero { gap: 29px; padding-block: 51px 54px; }
   .hero__portrait { min-height: 390px; }
   .biography { gap: 29px; }
-  .article { padding: 18px; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 

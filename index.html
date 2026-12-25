@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="styles/responsive.css">
   <script src="scripts/script.js" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">К содержанию</a>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="shell header__inner">
       <a class="brand" href="#top">
         <svg class="brand__icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5v21M9 26h14M5 10h22M8 10l-4 8h8l-4-8Zm16 0-4 8h8l-4-8Z"/></svg>
@@ -46,8 +46,8 @@
         </dl>
       </div>
       <figure class="hero__portrait">
-        <img src="assets/hero.webp" alt="Иллюстрация Сола Гудмана в ярком галстуке на фоне жалюзи" width="1440" height="960" fetchpriority="high">
-        <figcaption><span>Иллюстрация по мотивам сериала</span><strong>Сол Гудман</strong></figcaption>
+        <img src="assets/hero.webp" alt="Сол Гудман сидит за столом в сумеречном кабинете" width="1440" height="1080" fetchpriority="high">
+        <figcaption><span>Кадр из сериала</span><strong>Сол Гудман</strong></figcaption>
       </figure>
     </section>
 
@@ -81,19 +81,19 @@
     </section>
 
     <section class="section shell" id="gallery" aria-labelledby="gallery-title">
-      <div class="section__head"><h2 id="gallery-title">Галерея</h2><p>Четыре иллюстрации по мотивам истории героя.</p></div>
+      <div class="section__head"><h2 id="gallery-title">Галерея</h2><p>Четыре кадра из сериала «Лучше звоните Солу».</p></div>
       <div class="gallery">
         <a class="gallery__item" href="assets/hero.webp" data-caption="Сол Гудман">
-          <img src="assets/hero.webp" alt="Портрет Сола Гудмана в офисе с жалюзи" width="1440" height="960" loading="lazy"><span>Сол Гудман <b aria-hidden="true">↗</b></span>
+          <img src="assets/hero.webp" alt="Портрет Сола Гудмана в офисе с жалюзи" width="1440" height="1080" loading="lazy"><span>Сол Гудман <b aria-hidden="true">↗</b></span>
         </a>
-        <a class="gallery__item" href="assets/court.webp" data-caption="Джимми у суда">
-          <img src="assets/court.webp" alt="Джимми Макгилл несёт папки с документами по ступеням суда" width="1080" height="720" loading="lazy"><span>Джимми у суда <b aria-hidden="true">↗</b></span>
+        <a class="gallery__item" href="assets/court.webp" data-caption="На дороге в Альбукерке">
+          <img src="assets/court.webp" alt="Джимми Макгилл разговаривает по телефону у жёлтой машины" width="1080" height="720" loading="lazy"><span>На дороге в Альбукерке <b aria-hidden="true">↗</b></span>
         </a>
-        <a class="gallery__item" href="assets/office.webp" data-caption="Уголок кабинета">
-          <img src="assets/office.webp" alt="Красный телефон, папки и весы на столе адвоката" width="1080" height="720" loading="lazy"><span>Уголок кабинета <b aria-hidden="true">↗</b></span>
+        <a class="gallery__item" href="assets/office.webp" data-caption="Альбукерке ночью">
+          <img src="assets/office.webp" alt="Сол в клетчатом пиджаке возле неоновой вывески" width="1080" height="690" loading="lazy"><span>Альбукерке ночью <b aria-hidden="true">↗</b></span>
         </a>
-        <a class="gallery__item" href="assets/omaha.webp" data-caption="Тихое утро в Омахе">
-          <img src="assets/omaha.webp" alt="Чёрно-белый вид торгового центра с фигурой Джина у окна" width="1080" height="720" loading="lazy"><span>Тихое утро в Омахе <b aria-hidden="true">↗</b></span>
+        <a class="gallery__item" href="assets/omaha.webp" data-caption="Джин в Омахе">
+          <img src="assets/omaha.webp" alt="Чёрно-белый портрет Джина Таковика в очках и кепке" width="1080" height="720" loading="lazy"><span>Джин в Омахе <b aria-hidden="true">↗</b></span>
         </a>
       </div>
       <dialog class="viewer" id="viewer" aria-labelledby="viewer-caption">
@@ -139,7 +139,7 @@
     </section>
   </main>
   <footer class="site-footer">
-    <div class="shell site-footer__inner"><p>© 2026 Арендаренко Л.А. · Учебный фан-проект</p><a href="#top">Наверх <span aria-hidden="true">↑</span></a></div>
+    <div class="shell site-footer__inner"><p>© 2026 Арендаренко Л.А. · Учебный фан-проект</p><a href="credits.html">Источники фотографий</a><a href="#top">Наверх <span aria-hidden="true">↑</span></a></div>
   </footer>
 </body>
 </html>
