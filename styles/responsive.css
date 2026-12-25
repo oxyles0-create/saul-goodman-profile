@@ -1,0 +1,55 @@
+@media (max-width: 1030px) {
+  :root { --gutter: 26px; }
+  .hero { gap: 29px; padding-block: 51px 54px; }
+  .hero__portrait { min-height: 390px; }
+  .biography { gap: 29px; }
+  .article { padding: 18px; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+  :root { --gutter: 20px; }
+  .site-header .header__inner { min-height: 61px; }
+  .menu-button { display: block; }
+  .navigation {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: var(--gutter);
+    right: var(--gutter);
+    padding: 8px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 15px 28px #10090599;
+  }
+  .menu-button[aria-expanded="true"] + .navigation { display: grid; gap: 1px; }
+  .navigation a, .navigation .navigation__contact { padding: 9px 10px; }
+  .navigation .navigation__contact { border-color: transparent; }
+  .no-js .menu-button { display: none; }
+  .no-js .site-header { position: static; }
+  .no-js .header__inner { padding-block: 10px; flex-wrap: wrap; }
+  .no-js .navigation { display: flex; position: static; flex-wrap: wrap; }
+  .hero { grid-template-columns: 1fr; gap: 25px; padding-block: 36px 39px; }
+  .hero h1 { font-size: clamp(2.7rem, 11vw, 4.65rem); margin-block: 15px 12px; }
+  .hero__portrait { min-height: 0; aspect-ratio: 1.28; }
+  .hero__facts { margin-top: 21px; padding-top: 12px; }
+  .hero__portrait figcaption { bottom: 13px; left: 15px; right: 15px; }
+  .section { scroll-margin-top: 73px; padding-block: 31px 37px; }
+  .section__head { margin-bottom: 20px; }
+  .biography, .feedback { grid-template-columns: 1fr; gap: 20px; }
+  .skills { grid-template-columns: 1fr; gap: 10px; }
+  .skill { padding: 17px; }
+  .skill__icon { margin-bottom: 8px; }
+}
+
+@media (max-width: 425px) {
+  :root { --gutter: 15px; }
+  .brand { gap: 5px; }
+  .hero__description { font-size: .99rem; }
+  .hero__actions { margin-top: 20px; gap: 8px; }
+  .hero__actions .button { min-height: 43px; padding-inline: 9px; font-size: .78rem; }
+  .hero__facts { gap: 10px 24px; }
+  .gallery, .feedback__fields { grid-template-columns: 1fr; }
+  .timeline li { grid-template-columns: 29px minmax(0,1fr); gap: 8px; }
+}
